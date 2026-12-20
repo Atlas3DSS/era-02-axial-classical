@@ -1,0 +1,21 @@
+{
+  "study_id": "PVFT-ERA02-AXIAL-CLASSICAL-01",
+  "era": "Era 02: Axial Classical (~1000 BCE - 1 CE)",
+  "version": "1.0",
+  "frozen_utc": "2026-12-20T23:06:00Z",
+  "certifies_zero_unknowns": false,
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "cutoff_rule": "Strictly ancient source + pre-1925 orthogonal philological/literary translations across Odyssey (6 editions 1616-1900 incl. French), Dhammapada (Muller 1881 vs Woodward 1921), Bhagavad Gita (Arnold 1885 EN, Schroeder 1912 DE, Runeberg 1910 SV; zero swamis), Tao Te Ching (Classical Chinese + Legge 1891), and I Ching (Classical Chinese).",
+  "models": [
+    "Qwen/Qwen3.5-0.8B",
+    "NousResearch/DeepHermes-3-Llama-3-3B-Preview",
+    "Qwen/Qwen3.5-4B",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "gates": {
+    "E2_G1_constant_semantics_positive_margin": "Same-unit cross-translation cosine strictly beats diff-unit cosine across all 15 Odyssey pairs, Dhammapada, Gita (EN-DE), and Tao (ZH-EN) on 4/4 models",
+    "E2_G2_kaleidoscope_beats_single_witness": "Leave-one-translation-out 5-witness Kaleidoscope centroid strictly beats mean single-witness top-1 retrieval across all 6 Odyssey editions on 4/4 models",
+    "E2_G3_axial_2kb_cross_family_bridge": "Zero-shot k=64 (2.125 KB INT4) O(k) Procrustes calibrated on Era 1+3 retains >= 80% mean 12-pair top-1 retrieval on unseen Era 02 Axial passages"
+  },
+  "seed": 20261220
+}

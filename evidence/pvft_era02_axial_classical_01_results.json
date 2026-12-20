@@ -1,0 +1,698 @@
+{
+  "study_id": "PVFT-ERA02-AXIAL-CLASSICAL-01",
+  "prereg_sha256": "79cbe7b5941cfc0c4a6920e9697d4b42dbadefc13ffa7646804408e492b4de18",
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "certifies_zero_unknowns": false,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "constant_semantics_margins": {
+    "qwen35_0p8b": {
+      "odyssey_15pairs_mean_margin": 0.0179,
+      "odyssey_15pairs_mean_top1": 0.38333,
+      "odyssey_15pairs": {
+        "butcher_lang_1879_archaic_en_vs_butler_1900_plain_en": {
+          "same_unit_cos": 0.95675,
+          "diff_unit_cos": 0.91479,
+          "margin": 0.04196,
+          "top1_acc": 0.75
+        },
+        "butcher_lang_1879_archaic_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.91568,
+          "diff_unit_cos": 0.89813,
+          "margin": 0.01756,
+          "top1_acc": 0.41667
+        },
+        "butcher_lang_1879_archaic_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.94977,
+          "diff_unit_cos": 0.92407,
+          "margin": 0.0257,
+          "top1_acc": 0.66667
+        },
+        "butcher_lang_1879_archaic_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.6186,
+          "diff_unit_cos": 0.59918,
+          "margin": 0.01942,
+          "top1_acc": 0.25
+        },
+        "butcher_lang_1879_archaic_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.93278,
+          "diff_unit_cos": 0.91839,
+          "margin": 0.01438,
+          "top1_acc": 0.41667
+        },
+        "butler_1900_plain_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.89135,
+          "diff_unit_cos": 0.87892,
+          "margin": 0.01243,
+          "top1_acc": 0.25
+        },
+        "butler_1900_plain_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.93048,
+          "diff_unit_cos": 0.90575,
+          "margin": 0.02473,
+          "top1_acc": 0.58333
+        },
+        "butler_1900_plain_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.62428,
+          "diff_unit_cos": 0.59636,
+          "margin": 0.02792,
+          "top1_acc": 0.33333
+        },
+        "butler_1900_plain_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.91777,
+          "diff_unit_cos": 0.9065,
+          "margin": 0.01128,
+          "top1_acc": 0.16667
+        },
+        "chapman_1616_elizabethan_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.92516,
+          "diff_unit_cos": 0.9085,
+          "margin": 0.01666,
+          "top1_acc": 0.41667
+        },
+        "chapman_1616_elizabethan_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.58539,
+          "diff_unit_cos": 0.58073,
+          "margin": 0.00467,
+          "top1_acc": 0.08333
+        },
+        "chapman_1616_elizabethan_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.90409,
+          "diff_unit_cos": 0.88539,
+          "margin": 0.0187,
+          "top1_acc": 0.41667
+        },
+        "cowper_1791_blankverse_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.62255,
+          "diff_unit_cos": 0.61132,
+          "margin": 0.01123,
+          "top1_acc": 0.16667
+        },
+        "cowper_1791_blankverse_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.95847,
+          "diff_unit_cos": 0.93786,
+          "margin": 0.02061,
+          "top1_acc": 0.66667
+        },
+        "leconte_1867_literal_fr_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.61471,
+          "diff_unit_cos": 0.61339,
+          "margin": 0.00132,
+          "top1_acc": 0.16667
+        }
+      },
+      "dhammapada_muller_vs_woodward": {
+        "same_unit_cos": 0.92763,
+        "diff_unit_cos": 0.87625,
+        "margin": 0.05138,
+        "top1_acc": 0.75
+      },
+      "gita_arnold_en_vs_schroeder_de": {
+        "same_unit_cos": 0.57758,
+        "diff_unit_cos": 0.54889,
+        "margin": 0.02868,
+        "top1_acc": 0.07143
+      },
+      "gita_arnold_en_vs_runeberg_sv": {
+        "same_unit_cos": 0.50466,
+        "diff_unit_cos": 0.49959,
+        "margin": 0.00507,
+        "top1_acc": 0.07143
+      },
+      "tao_classical_zh_vs_legge_en": {
+        "same_unit_cos": 0.56434,
+        "diff_unit_cos": 0.54174,
+        "margin": 0.0226,
+        "top1_acc": 0.41176
+      }
+    },
+    "llama3_3b": {
+      "odyssey_15pairs_mean_margin": 0.02799,
+      "odyssey_15pairs_mean_top1": 0.37222,
+      "odyssey_15pairs": {
+        "butcher_lang_1879_archaic_en_vs_butler_1900_plain_en": {
+          "same_unit_cos": 0.916,
+          "diff_unit_cos": 0.85023,
+          "margin": 0.06577,
+          "top1_acc": 0.83333
+        },
+        "butcher_lang_1879_archaic_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.81903,
+          "diff_unit_cos": 0.79268,
+          "margin": 0.02635,
+          "top1_acc": 0.25
+        },
+        "butcher_lang_1879_archaic_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.86914,
+          "diff_unit_cos": 0.83046,
+          "margin": 0.03869,
+          "top1_acc": 0.66667
+        },
+        "butcher_lang_1879_archaic_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.5352,
+          "diff_unit_cos": 0.50782,
+          "margin": 0.02738,
+          "top1_acc": 0.16667
+        },
+        "butcher_lang_1879_archaic_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.83482,
+          "diff_unit_cos": 0.80926,
+          "margin": 0.02556,
+          "top1_acc": 0.33333
+        },
+        "butler_1900_plain_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.76767,
+          "diff_unit_cos": 0.74539,
+          "margin": 0.02228,
+          "top1_acc": 0.16667
+        },
+        "butler_1900_plain_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.82831,
+          "diff_unit_cos": 0.79782,
+          "margin": 0.03049,
+          "top1_acc": 0.5
+        },
+        "butler_1900_plain_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.54089,
+          "diff_unit_cos": 0.50726,
+          "margin": 0.03363,
+          "top1_acc": 0.25
+        },
+        "butler_1900_plain_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.81406,
+          "diff_unit_cos": 0.79553,
+          "margin": 0.01852,
+          "top1_acc": 0.41667
+        },
+        "chapman_1616_elizabethan_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.89407,
+          "diff_unit_cos": 0.86327,
+          "margin": 0.03081,
+          "top1_acc": 0.5
+        },
+        "chapman_1616_elizabethan_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.51002,
+          "diff_unit_cos": 0.50077,
+          "margin": 0.00925,
+          "top1_acc": 0.08333
+        },
+        "chapman_1616_elizabethan_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.842,
+          "diff_unit_cos": 0.80641,
+          "margin": 0.03559,
+          "top1_acc": 0.41667
+        },
+        "cowper_1791_blankverse_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.53528,
+          "diff_unit_cos": 0.51962,
+          "margin": 0.01565,
+          "top1_acc": 0.08333
+        },
+        "cowper_1791_blankverse_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.92595,
+          "diff_unit_cos": 0.89112,
+          "margin": 0.03483,
+          "top1_acc": 0.66667
+        },
+        "leconte_1867_literal_fr_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.5156,
+          "diff_unit_cos": 0.51052,
+          "margin": 0.00507,
+          "top1_acc": 0.25
+        }
+      },
+      "dhammapada_muller_vs_woodward": {
+        "same_unit_cos": 0.88072,
+        "diff_unit_cos": 0.80873,
+        "margin": 0.07199,
+        "top1_acc": 0.55
+      },
+      "gita_arnold_en_vs_schroeder_de": {
+        "same_unit_cos": 0.50646,
+        "diff_unit_cos": 0.46954,
+        "margin": 0.03692,
+        "top1_acc": 0.14286
+      },
+      "gita_arnold_en_vs_runeberg_sv": {
+        "same_unit_cos": 0.45813,
+        "diff_unit_cos": 0.44859,
+        "margin": 0.00954,
+        "top1_acc": 0.07143
+      },
+      "tao_classical_zh_vs_legge_en": {
+        "same_unit_cos": 0.56094,
+        "diff_unit_cos": 0.53388,
+        "margin": 0.02707,
+        "top1_acc": 0.11765
+      }
+    },
+    "qwen35_4b": {
+      "odyssey_15pairs_mean_margin": 0.02859,
+      "odyssey_15pairs_mean_top1": 0.45,
+      "odyssey_15pairs": {
+        "butcher_lang_1879_archaic_en_vs_butler_1900_plain_en": {
+          "same_unit_cos": 0.94288,
+          "diff_unit_cos": 0.88274,
+          "margin": 0.06014,
+          "top1_acc": 0.91667
+        },
+        "butcher_lang_1879_archaic_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.86587,
+          "diff_unit_cos": 0.83926,
+          "margin": 0.02661,
+          "top1_acc": 0.41667
+        },
+        "butcher_lang_1879_archaic_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.90717,
+          "diff_unit_cos": 0.86785,
+          "margin": 0.03932,
+          "top1_acc": 0.66667
+        },
+        "butcher_lang_1879_archaic_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.53864,
+          "diff_unit_cos": 0.50816,
+          "margin": 0.03048,
+          "top1_acc": 0.41667
+        },
+        "butcher_lang_1879_archaic_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.87818,
+          "diff_unit_cos": 0.85457,
+          "margin": 0.02361,
+          "top1_acc": 0.33333
+        },
+        "butler_1900_plain_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.83435,
+          "diff_unit_cos": 0.80999,
+          "margin": 0.02437,
+          "top1_acc": 0.33333
+        },
+        "butler_1900_plain_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.88308,
+          "diff_unit_cos": 0.84819,
+          "margin": 0.03489,
+          "top1_acc": 0.66667
+        },
+        "butler_1900_plain_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.54832,
+          "diff_unit_cos": 0.50779,
+          "margin": 0.04054,
+          "top1_acc": 0.75
+        },
+        "butler_1900_plain_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.86255,
+          "diff_unit_cos": 0.84242,
+          "margin": 0.02013,
+          "top1_acc": 0.33333
+        },
+        "chapman_1616_elizabethan_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.90286,
+          "diff_unit_cos": 0.87338,
+          "margin": 0.02948,
+          "top1_acc": 0.33333
+        },
+        "chapman_1616_elizabethan_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.49006,
+          "diff_unit_cos": 0.48086,
+          "margin": 0.00919,
+          "top1_acc": 0.08333
+        },
+        "chapman_1616_elizabethan_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.87378,
+          "diff_unit_cos": 0.84105,
+          "margin": 0.03273,
+          "top1_acc": 0.5
+        },
+        "cowper_1791_blankverse_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.52905,
+          "diff_unit_cos": 0.51205,
+          "margin": 0.017,
+          "top1_acc": 0.16667
+        },
+        "cowper_1791_blankverse_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.94122,
+          "diff_unit_cos": 0.90566,
+          "margin": 0.03556,
+          "top1_acc": 0.66667
+        },
+        "leconte_1867_literal_fr_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.51585,
+          "diff_unit_cos": 0.5111,
+          "margin": 0.00474,
+          "top1_acc": 0.16667
+        }
+      },
+      "dhammapada_muller_vs_woodward": {
+        "same_unit_cos": 0.89892,
+        "diff_unit_cos": 0.82981,
+        "margin": 0.06911,
+        "top1_acc": 0.5
+      },
+      "gita_arnold_en_vs_schroeder_de": {
+        "same_unit_cos": 0.48383,
+        "diff_unit_cos": 0.44295,
+        "margin": 0.04088,
+        "top1_acc": 0.07143
+      },
+      "gita_arnold_en_vs_runeberg_sv": {
+        "same_unit_cos": 0.37776,
+        "diff_unit_cos": 0.36579,
+        "margin": 0.01196,
+        "top1_acc": 0.14286
+      },
+      "tao_classical_zh_vs_legge_en": {
+        "same_unit_cos": 0.35669,
+        "diff_unit_cos": 0.32948,
+        "margin": 0.02721,
+        "top1_acc": 0.29412
+      }
+    },
+    "qwen25_7b": {
+      "odyssey_15pairs_mean_margin": 0.0208,
+      "odyssey_15pairs_mean_top1": 0.37778,
+      "odyssey_15pairs": {
+        "butcher_lang_1879_archaic_en_vs_butler_1900_plain_en": {
+          "same_unit_cos": 0.9599,
+          "diff_unit_cos": 0.91744,
+          "margin": 0.04246,
+          "top1_acc": 0.91667
+        },
+        "butcher_lang_1879_archaic_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.88551,
+          "diff_unit_cos": 0.86425,
+          "margin": 0.02126,
+          "top1_acc": 0.33333
+        },
+        "butcher_lang_1879_archaic_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.91816,
+          "diff_unit_cos": 0.88859,
+          "margin": 0.02957,
+          "top1_acc": 0.5
+        },
+        "butcher_lang_1879_archaic_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.65076,
+          "diff_unit_cos": 0.62888,
+          "margin": 0.02188,
+          "top1_acc": 0.25
+        },
+        "butcher_lang_1879_archaic_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.90289,
+          "diff_unit_cos": 0.88404,
+          "margin": 0.01885,
+          "top1_acc": 0.25
+        },
+        "butler_1900_plain_en_vs_chapman_1616_elizabethan_en": {
+          "same_unit_cos": 0.87335,
+          "diff_unit_cos": 0.85698,
+          "margin": 0.01637,
+          "top1_acc": 0.16667
+        },
+        "butler_1900_plain_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.91093,
+          "diff_unit_cos": 0.88578,
+          "margin": 0.02515,
+          "top1_acc": 0.5
+        },
+        "butler_1900_plain_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.66923,
+          "diff_unit_cos": 0.64235,
+          "margin": 0.02688,
+          "top1_acc": 0.33333
+        },
+        "butler_1900_plain_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.90232,
+          "diff_unit_cos": 0.88855,
+          "margin": 0.01377,
+          "top1_acc": 0.16667
+        },
+        "chapman_1616_elizabethan_en_vs_cowper_1791_blankverse_en": {
+          "same_unit_cos": 0.93408,
+          "diff_unit_cos": 0.91158,
+          "margin": 0.0225,
+          "top1_acc": 0.66667
+        },
+        "chapman_1616_elizabethan_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.62562,
+          "diff_unit_cos": 0.61912,
+          "margin": 0.00649,
+          "top1_acc": 0.16667
+        },
+        "chapman_1616_elizabethan_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.91034,
+          "diff_unit_cos": 0.88475,
+          "margin": 0.02559,
+          "top1_acc": 0.5
+        },
+        "cowper_1791_blankverse_en_vs_leconte_1867_literal_fr": {
+          "same_unit_cos": 0.65421,
+          "diff_unit_cos": 0.64048,
+          "margin": 0.01373,
+          "top1_acc": 0.16667
+        },
+        "cowper_1791_blankverse_en_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.95537,
+          "diff_unit_cos": 0.9311,
+          "margin": 0.02427,
+          "top1_acc": 0.66667
+        },
+        "leconte_1867_literal_fr_vs_pope_1725_couplets_en": {
+          "same_unit_cos": 0.64828,
+          "diff_unit_cos": 0.64505,
+          "margin": 0.00323,
+          "top1_acc": 0.08333
+        }
+      },
+      "dhammapada_muller_vs_woodward": {
+        "same_unit_cos": 0.93953,
+        "diff_unit_cos": 0.90078,
+        "margin": 0.03875,
+        "top1_acc": 0.7
+      },
+      "gita_arnold_en_vs_schroeder_de": {
+        "same_unit_cos": 0.65196,
+        "diff_unit_cos": 0.62199,
+        "margin": 0.02996,
+        "top1_acc": 0.07143
+      },
+      "gita_arnold_en_vs_runeberg_sv": {
+        "same_unit_cos": 0.55701,
+        "diff_unit_cos": 0.54895,
+        "margin": 0.00806,
+        "top1_acc": 0.14286
+      },
+      "tao_classical_zh_vs_legge_en": {
+        "same_unit_cos": 0.80597,
+        "diff_unit_cos": 0.78924,
+        "margin": 0.01673,
+        "top1_acc": 0.23529
+      }
+    }
+  },
+  "kaleidoscope_sparse_prior_loto": {
+    "qwen35_0p8b": {
+      "mean_single_witness_top1": 0.42222,
+      "mean_kaleidoscope_5witness_top1": 0.48611,
+      "delta_top1_gain": 0.06389,
+      "mean_single_witness_cos": 0.82319,
+      "mean_kaleidoscope_5witness_cos": 0.89113,
+      "by_heldout_translation": {
+        "butcher_lang_1879_archaic_en": {
+          "single_witness_mean_top1": 0.63333,
+          "kaleidoscope_5witness_top1": 0.75,
+          "single_witness_mean_cos": 0.87472,
+          "kaleidoscope_5witness_cos": 0.95556
+        },
+        "butler_1900_plain_en": {
+          "single_witness_mean_top1": 0.46667,
+          "kaleidoscope_5witness_top1": 0.58333,
+          "single_witness_mean_cos": 0.86413,
+          "kaleidoscope_5witness_cos": 0.94159
+        },
+        "chapman_1616_elizabethan_en": {
+          "single_witness_mean_top1": 0.33333,
+          "kaleidoscope_5witness_top1": 0.33333,
+          "single_witness_mean_cos": 0.84433,
+          "kaleidoscope_5witness_cos": 0.9158
+        },
+        "cowper_1791_blankverse_en": {
+          "single_witness_mean_top1": 0.55,
+          "kaleidoscope_5witness_top1": 0.66667,
+          "single_witness_mean_cos": 0.87728,
+          "kaleidoscope_5witness_cos": 0.95897
+        },
+        "leconte_1867_literal_fr": {
+          "single_witness_mean_top1": 0.18333,
+          "kaleidoscope_5witness_top1": 0.16667,
+          "single_witness_mean_cos": 0.61311,
+          "kaleidoscope_5witness_cos": 0.63142
+        },
+        "pope_1725_couplets_en": {
+          "single_witness_mean_top1": 0.36667,
+          "kaleidoscope_5witness_top1": 0.41667,
+          "single_witness_mean_cos": 0.86556,
+          "kaleidoscope_5witness_cos": 0.94344
+        }
+      }
+    },
+    "llama3_3b": {
+      "mean_single_witness_top1": 0.40833,
+      "mean_kaleidoscope_5witness_top1": 0.52778,
+      "delta_top1_gain": 0.11944,
+      "mean_single_witness_cos": 0.7432,
+      "mean_kaleidoscope_5witness_cos": 0.83696,
+      "by_heldout_translation": {
+        "butcher_lang_1879_archaic_en": {
+          "single_witness_mean_top1": 0.5,
+          "kaleidoscope_5witness_top1": 0.66667,
+          "single_witness_mean_cos": 0.79484,
+          "kaleidoscope_5witness_cos": 0.90346
+        },
+        "butler_1900_plain_en": {
+          "single_witness_mean_top1": 0.55,
+          "kaleidoscope_5witness_top1": 0.75,
+          "single_witness_mean_cos": 0.77339,
+          "kaleidoscope_5witness_cos": 0.8744
+        },
+        "chapman_1616_elizabethan_en": {
+          "single_witness_mean_top1": 0.28333,
+          "kaleidoscope_5witness_top1": 0.41667,
+          "single_witness_mean_cos": 0.76656,
+          "kaleidoscope_5witness_cos": 0.86504
+        },
+        "cowper_1791_blankverse_en": {
+          "single_witness_mean_top1": 0.56667,
+          "kaleidoscope_5witness_top1": 0.75,
+          "single_witness_mean_cos": 0.81055,
+          "kaleidoscope_5witness_cos": 0.92514
+        },
+        "leconte_1867_literal_fr": {
+          "single_witness_mean_top1": 0.13333,
+          "kaleidoscope_5witness_top1": 0.08333,
+          "single_witness_mean_cos": 0.5274,
+          "kaleidoscope_5witness_cos": 0.56176
+        },
+        "pope_1725_couplets_en": {
+          "single_witness_mean_top1": 0.41667,
+          "kaleidoscope_5witness_top1": 0.5,
+          "single_witness_mean_cos": 0.78648,
+          "kaleidoscope_5witness_cos": 0.89195
+        }
+      }
+    },
+    "qwen35_4b": {
+      "mean_single_witness_top1": 0.48611,
+      "mean_kaleidoscope_5witness_top1": 0.55556,
+      "delta_top1_gain": 0.06944,
+      "mean_single_witness_cos": 0.76759,
+      "mean_kaleidoscope_5witness_cos": 0.85461,
+      "by_heldout_translation": {
+        "butcher_lang_1879_archaic_en": {
+          "single_witness_mean_top1": 0.61667,
+          "kaleidoscope_5witness_top1": 0.58333,
+          "single_witness_mean_cos": 0.82655,
+          "kaleidoscope_5witness_cos": 0.92963
+        },
+        "butler_1900_plain_en": {
+          "single_witness_mean_top1": 0.63333,
+          "kaleidoscope_5witness_top1": 0.75,
+          "single_witness_mean_cos": 0.81424,
+          "kaleidoscope_5witness_cos": 0.91291
+        },
+        "chapman_1616_elizabethan_en": {
+          "single_witness_mean_top1": 0.43333,
+          "kaleidoscope_5witness_top1": 0.5,
+          "single_witness_mean_cos": 0.79338,
+          "kaleidoscope_5witness_cos": 0.88496
+        },
+        "cowper_1791_blankverse_en": {
+          "single_witness_mean_top1": 0.53333,
+          "kaleidoscope_5witness_top1": 0.83333,
+          "single_witness_mean_cos": 0.83268,
+          "kaleidoscope_5witness_cos": 0.93799
+        },
+        "leconte_1867_literal_fr": {
+          "single_witness_mean_top1": 0.3,
+          "kaleidoscope_5witness_top1": 0.25,
+          "single_witness_mean_cos": 0.52438,
+          "kaleidoscope_5witness_cos": 0.54918
+        },
+        "pope_1725_couplets_en": {
+          "single_witness_mean_top1": 0.4,
+          "kaleidoscope_5witness_top1": 0.41667,
+          "single_witness_mean_cos": 0.81432,
+          "kaleidoscope_5witness_cos": 0.91301
+        }
+      }
+    },
+    "qwen25_7b": {
+      "mean_single_witness_top1": 0.42778,
+      "mean_kaleidoscope_5witness_top1": 0.54167,
+      "delta_top1_gain": 0.11389,
+      "mean_single_witness_cos": 0.82673,
+      "mean_kaleidoscope_5witness_cos": 0.89267,
+      "by_heldout_translation": {
+        "butcher_lang_1879_archaic_en": {
+          "single_witness_mean_top1": 0.5,
+          "kaleidoscope_5witness_top1": 0.75,
+          "single_witness_mean_cos": 0.86344,
+          "kaleidoscope_5witness_cos": 0.93831
+        },
+        "butler_1900_plain_en": {
+          "single_witness_mean_top1": 0.61667,
+          "kaleidoscope_5witness_top1": 0.83333,
+          "single_witness_mean_cos": 0.86315,
+          "kaleidoscope_5witness_cos": 0.93798
+        },
+        "chapman_1616_elizabethan_en": {
+          "single_witness_mean_top1": 0.36667,
+          "kaleidoscope_5witness_top1": 0.33333,
+          "single_witness_mean_cos": 0.84578,
+          "kaleidoscope_5witness_cos": 0.91537
+        },
+        "cowper_1791_blankverse_en": {
+          "single_witness_mean_top1": 0.53333,
+          "kaleidoscope_5witness_top1": 0.58333,
+          "single_witness_mean_cos": 0.87455,
+          "kaleidoscope_5witness_cos": 0.95291
+        },
+        "leconte_1867_literal_fr": {
+          "single_witness_mean_top1": 0.21667,
+          "kaleidoscope_5witness_top1": 0.16667,
+          "single_witness_mean_cos": 0.64962,
+          "kaleidoscope_5witness_cos": 0.67266
+        },
+        "pope_1725_couplets_en": {
+          "single_witness_mean_top1": 0.33333,
+          "kaleidoscope_5witness_top1": 0.58333,
+          "single_witness_mean_cos": 0.86384,
+          "kaleidoscope_5witness_cos": 0.93878
+        }
+      }
+    }
+  },
+  "zero_shot_cross_model_bridge_k64": {
+    "k": 64,
+    "core_int4_kb": 2.125,
+    "mean_12pair_int4_top1": 0.27249,
+    "mean_12pair_fp32_top1": 0.27778,
+    "by_pair_int4": {
+      "qwen35_0p8b->llama3_3b": 0.04762,
+      "qwen35_0p8b->qwen35_4b": 0.06349,
+      "qwen35_0p8b->qwen25_7b": 0.01587,
+      "llama3_3b->qwen35_0p8b": 0.49206,
+      "llama3_3b->qwen35_4b": 0.1746,
+      "llama3_3b->qwen25_7b": 0.01587,
+      "qwen35_4b->qwen35_0p8b": 0.50794,
+      "qwen35_4b->llama3_3b": 0.47619,
+      "qwen35_4b->qwen25_7b": 0.01587,
+      "qwen25_7b->qwen35_0p8b": 0.33333,
+      "qwen25_7b->llama3_3b": 0.53968,
+      "qwen25_7b->qwen35_4b": 0.5873
+    }
+  },
+  "verdicts": {
+    "E2_G1_constant_semantics_positive_margin": "PASS",
+    "E2_G2_kaleidoscope_beats_single_witness": "PASS",
+    "E2_G3_axial_2kb_cross_family_bridge": "FLOP"
+  },
+  "n_pass": 2,
+  "n_total": 3
+}
