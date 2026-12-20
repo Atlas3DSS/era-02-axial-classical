@@ -1,6 +1,6 @@
 # CENTAUR Protocol: Era 02 Axial Classical Kaleidoscope Results
 
-This mid-layer reference accompanies [README.md](README.md) and links directly to [Atlas3DSS/human-text-strata](https://github.com/Atlas3DSS/human-text-strata) and [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools).
+This mid-layer reference accompanies [README.md](README.md) and links directly to [Atlas3DSS/platos-kaleidoscope](https://github.com/Atlas3DSS/platos-kaleidoscope) and [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools).
 
 ## 1. Six-Witness *Odyssey* Kaleidoscope LOTO Test (`E2_G2 PASS`, `4/4` Models)
 

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "era-02-axial-classical"
 version = "0.1.0"
-description = "Era 02 (~1000 BCE-1 CE) Axial Classical 6-witness Odyssey gradient, Dhammapada, 3-lang Gita, Tao/I Ching, and Kaleidoscope sparse prior verifier tied to Atlas3DSS/human-text-strata and Atlas3DSS/frm-tools."
+description = "Era 02 (~1000 BCE-1 CE) Axial Classical 6-witness Odyssey gradient, Dhammapada, 3-lang Gita, Tao/I Ching, and Kaleidoscope sparse prior verifier tied to Atlas3DSS/platos-kaleidoscope and Atlas3DSS/frm-tools."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
