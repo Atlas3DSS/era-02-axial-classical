@@ -11,12 +11,14 @@
 Pre-registered live-silicon test (`PVFT-ERA02-AXIAL-CLASSICAL-01`, `2/3 PASS`) across 5 Axial canons (*Odyssey* 6 orthogonal editions 1616-1900 incl. French, *Dhammapada* Müller vs Woodward, *Bhagavad Gita* EN/DE/SV, *Tao Te Ching* Classical Chinese + Legge, *I Ching*) on `0.8B`, `3B`, `4B`, and `7B`:
 
 - **`E2_G1 PASS` (Constant-Semantics Margin):** Same-book/chapter cross-translation cosine strictly beats different-unit cosine across all 15 *Odyssey* pairs, *Dhammapada*, *Gita*, and *Tao Te Ching* on `4/4` models.
-- **`E2_G2 PASS` (Kaleidoscope Sparse Prior):** Averaging 5 orthogonal *Odyssey* translations strictly beats single-witness retrieval of the held-out 6th edition on **`4/4` models** (`Llama-3-3B`: `40.8% -> 52.8%`; `Qwen2.5-7B`: `42.8% -> 54.2%`; `Qwen3.5-4B`: `48.6% -> 55.6%`; `Qwen3.5-0.8B`: `42.2% -> 48.6%`).
+- **`E2_G2 PASS` (Kaleidoscope Sparse Prior):** Averaging 5 orthogonal *Odyssey* translations strictly beats single-witness retrieval in 6-edition mean Top-1 on **`4/4` models** (`Llama-3-3B`: `40.8% -> 52.8%`; `Qwen2.5-7B`: `42.8% -> 54.2%`; `Qwen3.5-4B`: `48.6% -> 55.6%`; `Qwen3.5-0.8B`: `42.2% -> 48.6%`), **with a documented cross-lingual exception:** the held-out French edition (`leconte_1867_literal_fr`) *dropped* in Top-1 under 5-witness averaging on `4/4` models (full per-edition caveat and Wilson 95% CIs in [CENTAUR.md](CENTAUR.md)).
 - **`E2_G3 FLOP` (Honest Cross-Era Break):** Zero-shot `k=64` (`2.125 KB`) transfer from Eras 01+03 to unseen Era 02 hit `27.25%` (`A1` multi-chart curvature).
 
 ## Target System & Reproduce
 
-POSIX, Linux, macOS, or Windows with Python `3.10+`, CPU-only, stdlib-only.
+Offline verifier runs on POSIX, Linux, macOS, or Windows with Python `3.10+`, CPU-only, stdlib-only.
+
+- **Original GPU Extraction Hardware & Settings (`evidence/pvft_era02_axial_classical_01_results.json`):** `Tesla V100-PCIE-32GB` (`32 GiB` VRAM, SM70, `torch.backends.cudnn.enabled=False`), `torch.float16`, sequential single-model loading (`~1.6 / 6.4 / 8.0 / 15.2 GB` nominal FP16 weights; inference-only extraction). Embeddings: penultimate layer `hidden_states[-2]` (cast to `float32`), attention-mask-weighted mean pooling, L2 row normalization, `max_length=192`, `padding=True`, `truncation=True`, `batch_size=16`, `use_cache=False`. Joint 4-era x 4-model wall time: **`148.24 s`** (per-era split, peak GPU VRAM, and peak host RAM were not logged separately in the original run).
 
 ```bash
 sha256sum --strict -c SHA256SUMS.txt

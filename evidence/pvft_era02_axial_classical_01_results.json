@@ -694,5 +694,43 @@
     "E2_G3_axial_2kb_cross_family_bridge": "FLOP"
   },
   "n_pass": 2,
-  "n_total": 3
+  "n_total": 3,
+  "runtime_metadata": {
+    "gpu": "Tesla V100-PCIE-32GB (32 GiB VRAM, SM70, torch.backends.cudnn.enabled=False)",
+    "dtype": "torch.float16",
+    "models_sequential": [
+      "Qwen/Qwen3.5-0.8B (~1.6 GB FP16)",
+      "DeepHermes-3-Llama-3-3B-Preview (~6.4 GB FP16)",
+      "Qwen/Qwen3.5-4B (~8.0 GB FP16)",
+      "Qwen/Qwen2.5-7B-Instruct (~15.2 GB FP16, inference-only hidden-state extraction; active weight training remains capped <=4B)"
+    ],
+    "gpu_residency": "sequential_single_model_with_gc_and_empty_cache",
+    "elapsed_s_joint_4era_4model": 148.24,
+    "peak_vram_gb": "not_logged_in_original_run",
+    "peak_host_ram_gb": "not_logged_in_original_run",
+    "embedding_extraction": {
+      "hidden_layer": "penultimate (hidden_states[-2], cast to float32)",
+      "pooling": "attention_mask_weighted_mean",
+      "normalization": "L2_row_unit_norm",
+      "max_length": 192,
+      "padding": true,
+      "truncation": true,
+      "batch_size": 16,
+      "use_cache": false
+    },
+    "per_era_elapsed_s": "not_split_logged_in_joint_4era_run (joint 4-era x 4-model wall time = 148.24 s)",
+    "uncertainty_accounting": {
+      "sample_sizes": {
+        "odyssey_books_per_edition": 12,
+        "odyssey_loto_pooled_queries": 72,
+        "dhammapada_chapters": 20,
+        "gita_discourses": 14,
+        "tao_chapters": 17
+      },
+      "discrete_top1_ci_method": "Wilson score 95% CI reported in CENTAUR.md; cross-pair Odyssey 15-pair margin SD/SE computed from stored pair margins",
+      "continuous_cosine_se": "per_chapter_similarity_matrices_not_stored_in_aggregate_json; single-pair cosine margins (min 0.00132 on cross-lingual leconte_1867_literal_fr vs pope_1725) carry unquantified per-chapter variance",
+      "heldout_french_drop_note": "leconte_1867_literal_fr top-1 dropped under 5-witness averaging on 4/4 models despite mean 6-edition top-1 rising on 4/4 models"
+    },
+    "original_sealed_results_sha256": "260c537decade04749f1400ad053e39aadb667e4d9ddb0a20e72197bc67cde44"
+  }
 }
