@@ -1,0 +1,104 @@
+{
+  "schema": "atlas_phase2_substrate_decomposition/v1",
+  "certifies_zero_unknowns": false,
+  "repo": "era-02-axial-classical",
+  "t1_commit_sha": "7aefde83d30ef3e00d56e9f0dc4a8d5f3c0d5597",
+  "status": "DECOMPOSED_PUSHED_DOWN",
+  "measurement_host": {
+    "cpu": "AMD Ryzen 9 5900XT 16-Core Processor",
+    "runtime": "CPython 3.12.3 (stdlib-only, CPU-only, 0 GPU)"
+  },
+  "sealed_0444_files_untouched": [],
+  "summary": {
+    "tier_distribution": {
+      "T0_VL_EXACT": [
+        "era02_axial/__init__.py",
+        "era02_axial/core.py::verify_era02_evidence",
+        "tests/test_era02_axial.py::TestEra02Axial.test_loto_kaleidoscope_gain_positive",
+        "tests/test_era02_axial.py::TestEra02Axial.test_evidence_cli_and_pep257",
+        "evidence/PREREG_ERA02_AXIAL_CLASSICAL_01.json",
+        "evidence/pvft_era02_axial_classical_01_results.json",
+        "SHA256SUMS.txt"
+      ],
+      "T1_NGRAM_LUT": [],
+      "T2_LOW_LEVEL_KERNEL": [
+        "era02_axial/core.py::_norm",
+        "era02_axial/core.py::loto_kaleidoscope_gain",
+        "era02_axial/cli.py::main"
+      ],
+      "T3_MINIMAL_NEURAL_RESIDUAL": []
+    },
+    "neural_residual_toggle_off_parity": "0.0 (zero executable T3 neural code in repository; bundled evidence JSON records historical read-only extraction outputs)"
+  },
+  "pushdowns_executed": [
+    {
+      "target": "era02_axial/core.py::loto_kaleidoscope_gain",
+      "from_tier": "T2_LOW_LEVEL_KERNEL (O(m^2 * dim) with redundant _cos re-normalizations)",
+      "to_tier": "T2_LOW_LEVEL_KERNEL (O(m * dim) algebraic total-sum formulation, zero redundant normalizations, removed _cos helper)",
+      "change": "Replaced nested O(m^2 * dim) pairwise cosine and per-holdout centroid recomputation with single-pass total-sum S = sum_j u_j and exact identity <S - u_h, u_h> / (m - 1) and <S - u_h, u_h> / ||S - u_h||_2.",
+      "measured_delta": "m=6, dim=1024 (Odyssey 6-witness scale): 8.231 ms -> 1.043 ms (7.89x speedup); m=32, dim=1024: 181.127 ms -> 4.487 ms (40.37x speedup); exact 6-decimal parity verified; total functions reduced 7 -> 6; 0 external dependencies."
+    }
+  ],
+  "modules": [
+    {
+      "module": "era02_axial/__init__.py",
+      "tier": "T0_VL_EXACT",
+      "functions": [],
+      "notes": "Static public re-export manifest."
+    },
+    {
+      "module": "era02_axial/core.py",
+      "tier": "T2_LOW_LEVEL_KERNEL",
+      "functions": [
+        {
+          "name": "_norm",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "O(dim) pure-stdlib L2 normalization (zero-guarded at 1e-12)",
+          "kill_predicate": "Falsified if non-zero output norm drifts from 1.0 by > 1e-12."
+        },
+        {
+          "name": "loto_kaleidoscope_gain",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "O(m * dim) pure-stdlib exact LOTO cosine and centroid evaluator (1.043 ms at m=6, dim=1024)",
+          "kill_predicate": "Falsified if single_mean_cos, kaleidoscope_mean_cos, or delta_gain diverges from exact O(m^2 * dim) definition by > 1e-6."
+        },
+        {
+          "name": "verify_era02_evidence",
+          "tier": "T0_VL_EXACT",
+          "cost": "O(bytes) SHA-256 PREREG pin check + certifies_zero_unknowns=False invariant",
+          "kill_predicate": "Falsified on any 1-bit PREREG SHA-256 mismatch or certifies_zero_unknowns != False."
+        }
+      ]
+    },
+    {
+      "module": "era02_axial/cli.py",
+      "tier": "T2_LOW_LEVEL_KERNEL",
+      "functions": [
+        {
+          "name": "main",
+          "tier": "T2_LOW_LEVEL_KERNEL",
+          "cost": "Pure-stdlib argparse CLI dispatcher",
+          "kill_predicate": "Falsified if audit-evidence returns non-zero."
+        }
+      ]
+    },
+    {
+      "module": "tests/test_era02_axial.py",
+      "tier": "T0_VL_EXACT",
+      "functions": [
+        {
+          "name": "TestEra02Axial.test_loto_kaleidoscope_gain_positive",
+          "tier": "T0_VL_EXACT",
+          "cost": "Deterministic LOTO gain assertion (<1 ms)",
+          "kill_predicate": "Falsified if delta_gain <= 0.05."
+        },
+        {
+          "name": "TestEra02Axial.test_evidence_cli_and_pep257",
+          "tier": "T0_VL_EXACT",
+          "cost": "PREREG SHA, CLI, home-leak, and PEP-257 AST check (~3 ms)",
+          "kill_predicate": "Falsified on SHA mismatch, home-path leak, or missing docstring."
+        }
+      ]
+    }
+  ]
+}
